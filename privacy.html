@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sideye — privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>sideye privacy policy</h1>
+<br>
+<strong>Effective: July 5, 2026</strong>
+<br>
+sideye is a price-comparison app: you scan a product, we search the
+market. This policy says exactly what data that involves — in the same
+plain language the app uses.
+<br>
+<h2>No account, no identity</h2>
+<br>
+sideye has no sign-up, no login, and never asks who you are. The app
+generates a random device identifier (a UUID stored in your device's
+Keychain) so we can count usage without knowing you. It is not your
+Apple ID, not your advertising identifier, and cannot be linked back to
+you by us or anyone else. You can see it any time in the app's settings.
+<br>
+<h2>What we collect</h2>
+<br>
+<strong>Usage data (on by default, switchable off in settings):</strong> which
+features get used — a scan started, a result section tapped, a listing
+opened. Each event carries the anonymous device identifier and product
+context (for example, the product name a scan identified). We use this
+to understand what works and to improve matching. It is never linked to
+your identity and never used to track you across other apps or websites.
+<br>
+<strong>Scan photos (OFF by default, explicit opt-in):</strong> if you turn on
+"share scan photos," the photo you scanned is uploaded to a private
+storage bucket to improve product matching. It is never public and never
+used for anything else. Leave the toggle off and photos are not stored
+by us.
+<br>
+<h2>How a scan works (transient processing)</h2>
+<br>
+To identify the product in your photo, the image is processed at scan
+time by our server and an AI vision service (Anthropic's Claude API),
+and the resulting product description is sent to shopping-search
+services (the Shopify product catalog; SerpAPI for wider-market prices)
+to find listings. This processing is transient — it happens to answer
+your scan, and unless you opted in to photo sharing, we do not keep the
+image.
+<br>
+<h2>What we never do</h2>
+<br>
+<ul><li>No advertising identifiers (IDFA), no cross-app or cross-site tracking.</li>
+<li>No ads, no data brokers, no selling or renting data. Ever.</li>
+<li>No contacts, location, microphone, or camera access. Photos enter the</li>
+</ul>  app only when you pick or share one yourself.
+<br>
+<h2>Where data lives</h2>
+<br>
+Our backend runs on Supabase, hosted on AWS in Ireland (eu-west-1).
+Exchange rates, product listings, and prices shown in the app come from
+public sources and are not personal data.
+<br>
+<h2>Retention and deletion</h2>
+<br>
+Usage data is kept while it is useful for improving the product. To
+delete everything associated with your device, email us the device
+identifier shown in the app's settings and we will erase it promptly.
+Deleting the app stops all collection; reinstalling on the same device
+reuses the same anonymous identifier unless you ask us to erase it.
+<br>
+<h2>Children</h2>
+<br>
+sideye is a shopping utility, not directed at children under 13, and
+collects no personal information from anyone.
+<br>
+<h2>Changes</h2>
+<br>
+If this policy changes, the new version appears at this address with a
+new effective date. Material changes will be called out in the app.
+<br>
+<h2>Contact</h2>
+<br>
+Nemanja Djuric — <a href="mailto:nemanja.g.djuric@gmail.com">nemanja.g.djuric@gmail.com</a>
+<footer><p><a href="index.html">sideye home</a></p></footer>
+</main>
+</body>
+</html>
