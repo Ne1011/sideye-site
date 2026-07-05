@@ -1,6 +1,6 @@
 :root {
   --paper: #faf7f4; --ink: #2c2c2a; --faint: rgba(44,44,42,.52);
-  --violet: #534ab7;
+  --accent: #2d6a8f;
 }
 * { box-sizing: border-box; }
 body {
@@ -14,7 +14,7 @@ h1.mark { text-align: center; font-size: 44px; margin: 0; letter-spacing: -0.5px
 p.tag { text-align: center; color: var(--faint); font-style: italic; margin: 2px 0 48px; font-size: 19px; }
 h1, h2 { font-weight: 700; }
 h2 { font-size: 20px; margin-top: 36px; }
-a { color: var(--violet); }
+a { color: var(--accent); }
 .card {
   background: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.9);
   border-radius: 22px; padding: 20px 24px; margin: 16px 0;
